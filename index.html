@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<title>Snake no jardim</title>
+<meta name="description" content="Jogo Snake jogável passado num jardim soalheiro, para 1 jogador ou 2 no mesmo teclado (setas contra WASD). Come-se maçãs para pontuar; a velocidade sobe a cada 5 pontos e caem pedregulhos a partir dos 10. Tem som, confetes, recorde guardado no navegador, pausa e recomeçar. Fundo amarelo-sol, relva aos quadrados, cobras rechonchudas azul e laranja.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Snake</h1>
+  <dl>
+    <div class="p2" id="hud2" hidden><dt>WASD</dt><dd id="score2">0</dd></div>
+    <div class="p1"><dt id="name1">Pontos</dt><dd id="score">0</dd></div>
+    <div><dt>Nível</dt><dd id="level">1</dd><div id="pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div id="hudBest"><dt>Recorde</dt><dd id="best">0</dd></div>
+  </dl>
+</header>
+<main><div id="box">
+  <canvas id="cv" tabindex="0" aria-label="Tabuleiro do Snake"></canvas>
+  <div id="flash" aria-hidden="true"></div>
+  <div id="over"><section>
+    <h2 id="msg" role="status">Pronto?</h2>
+    <p id="sub">Mais rápido a cada 5 pontos. Pedregulhos a partir dos 10.</p>
+    <div><button id="go" hidden>Continuar</button><button id="one">1 jogador</button><button id="two">2 jogadores</button></div></section>
+  </div>
+</div></main>
+<footer>
+  <p id="hint">Setas, WASD ou deslizar. Espaço pausa.</p>
+  <div><button id="mute" aria-pressed="false">Som: sim</button><button id="fx">Efeitos: sim</button><button id="pause" disabled>Pausa</button><button id="again">Recomeçar</button></div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/state.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/render.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
